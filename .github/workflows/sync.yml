@@ -14,30 +14,49 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch ICS feed
+      - name: Fetch ICS feed (direct, then Wayback fallback)
         run: |
           set -euo pipefail
-          ok=0
-          for i in 1 2 3; do
-            code=$(curl -sS -o museum.ics.new -w "%{http_code}" -L \
-              --max-time 60 \
-              "https://www.cdm.org/calendar/?ical=1" || echo 000)
-            echo "attempt $i: HTTP $code"
-            if [ "$code" = "200" ] && grep -q "BEGIN:VCALENDAR" museum.ics.new 2>/dev/null; then
-              ok=1
-              break
-            fi
-            sleep 30
-          done
-          if [ "$ok" != "1" ]; then
-            echo "::error::Feed fetch failed or response was not a valid ICS (keeping previous mirror)"
-            rm -f museum.ics.new
+          FEED="https://www.cdm.org/calendar/?ical=1"
+          got=0
+
+          # 1) Direct attempt — works if cdm.org ever stops blocking runner IPs
+          code=$(curl -sS -o raw.ics -w "%{http_code}" -L --max-time 60 "$FEED" || echo 000)
+          echo "direct fetch: HTTP $code"
+          if [ "$code" = "200" ] && grep -q "BEGIN:VCALENDAR" raw.ics 2>/dev/null; then
+            got=1
+          fi
+
+          # 2) Wayback Save-Page-Now fallback: IA's fetchers are not blocked by
+          #    cdm.org. Trigger a save, then pull the raw archived bytes (id_).
+          if [ "$got" != "1" ]; then
+            for i in 1 2 3; do
+              loc=$(curl -sS -o /dev/null -w "%{redirect_url}" -m 180 \
+                "https://web.archive.org/save/$FEED" || true)
+              ts=$(printf '%s' "$loc" | grep -oE '/web/[0-9]+' | head -1 | sed 's#/web/##')
+              echo "spn attempt $i: ts='${ts}'"
+              if [ -n "$ts" ]; then
+                curl -sS --compressed -m 120 -o raw.ics \
+                  "https://web.archive.org/web/${ts}id_/$FEED" || true
+                if grep -q "BEGIN:VCALENDAR" raw.ics 2>/dev/null; then
+                  got=1
+                  break
+                fi
+              fi
+              sleep 45
+            done
+          fi
+
+          if [ "$got" != "1" ]; then
+            echo "::error::All fetch methods failed (keeping previous mirror)"
+            rm -f raw.ics
             exit 1
           fi
 
-      - name: Commit if changed
+      - name: Extract, validate, commit
         run: |
           set -euo pipefail
+          python3 extract_ics.py raw.ics museum.ics.new
           if [ -f museum.ics ] && cmp -s museum.ics museum.ics.new; then
             echo "Feed unchanged"
             rm -f museum.ics.new
