@@ -1,0 +1,449 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Children's Discovery Museum of San Jose - ECPv6.18.7//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Children's Discovery Museum of San Jose
+X-ORIGINAL-URL:https://www.cdm.org
+X-WR-CALDESC:Events for Children's Discovery Museum of San Jose
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-Robots-Tag:noindex
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20250309T100000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20251102T090000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20260308T100000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20261101T090000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20270314T100000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20271107T090000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20260909T174840Z
+CREATED:20250609T180928Z
+LAST-MODIFIED:20260909T174840Z
+UID:10008909-1798329600-1798415999@www.cdm.org
+SUMMARY:Outdoor Experiences
+DESCRIPTION:
+URL:https://www.cdm.org/event/outdoor-experiences/2026-12-27/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/bills-backyard-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20260909T174719Z
+CREATED:20250609T181223Z
+LAST-MODIFIED:20260909T174719Z
+UID:10008491-1798329600-1798415999@www.cdm.org
+SUMMARY:Indoor Exhibits
+DESCRIPTION:
+URL:https://www.cdm.org/event/indoor-exhibits/2026-12-27/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/airmaze-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261207T223435Z
+CREATED:20261207T223435Z
+LAST-MODIFIED:20261207T223435Z
+UID:10010311-1798329600-1798415999@www.cdm.org
+SUMMARY:Birthday - December 27 AM
+DESCRIPTION:
+URL:https://www.cdm.org/event/birthday-december-27-am/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Birthday Party
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20251120T223326Z
+CREATED:20251120T223326Z
+LAST-MODIFIED:20251120T223326Z
+UID:10004476-1798416000-1798502399@www.cdm.org
+SUMMARY:Indoor Exhibits
+DESCRIPTION:
+URL:https://www.cdm.org/event/indoor-exhibits-2/2026-12-28/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/airmaze-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+DTSTAMP:20251120T223549Z
+CREATED:20251120T223549Z
+LAST-MODIFIED:20251120T223549Z
+UID:10004912-1798416000-1798502399@www.cdm.org
+SUMMARY:Outdoor Experiences
+DESCRIPTION:
+URL:https://www.cdm.org/event/outdoor-experiences-2/2026-12-28/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/bills-backyard-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261228T093000
+DTEND;TZID=America/Los_Angeles:20261228T163000
+DTSTAMP:20260710T171832Z
+CREATED:20250801T205345Z
+LAST-MODIFIED:20260710T171832Z
+UID:10006973-1798450200-1798475400@www.cdm.org
+SUMMARY:Holiday Hours Dec-Jan
+DESCRIPTION:
+URL:https://www.cdm.org/event/holiday-hours-january/2026-12-28/
+CATEGORIES:Museum Hours
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20260909T174840Z
+CREATED:20250609T180928Z
+LAST-MODIFIED:20260909T174840Z
+UID:10008910-1798502400-1798588799@www.cdm.org
+SUMMARY:Outdoor Experiences
+DESCRIPTION:
+URL:https://www.cdm.org/event/outdoor-experiences/2026-12-29/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/bills-backyard-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20260909T174719Z
+CREATED:20250609T181223Z
+LAST-MODIFIED:20260909T174719Z
+UID:10008492-1798502400-1798588799@www.cdm.org
+SUMMARY:Indoor Exhibits
+DESCRIPTION:
+URL:https://www.cdm.org/event/indoor-exhibits/2026-12-29/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/airmaze-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261229T093000
+DTEND;TZID=America/Los_Angeles:20261229T163000
+DTSTAMP:20260710T171832Z
+CREATED:20250801T205345Z
+LAST-MODIFIED:20260710T171832Z
+UID:10006974-1798536600-1798561800@www.cdm.org
+SUMMARY:Holiday Hours Dec-Jan
+DESCRIPTION:
+URL:https://www.cdm.org/event/holiday-hours-january/2026-12-29/
+CATEGORIES:Museum Hours
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261229T093000
+DTEND;TZID=America/Los_Angeles:20261229T163000
+DTSTAMP:20261119T180800Z
+CREATED:20261112T234058Z
+LAST-MODIFIED:20261119T180800Z
+UID:10009429-1798536600-1798561800@www.cdm.org
+SUMMARY:Iceless Skating Rink
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nGlide Into Winter Fun at the Purple Museum! \nGet ready to glide\, spin\, and make magical winter memories at Children's Discovery Museum of San Jose! Our Iceless Skating Rink brings the excitement of ice skating indoors\, offering a fun-filled skating experience for the whole family without the ice! Whether taking your first glide or showing off your best moves\, everyone can join in the wintertime fun. \nIt's the perfect way to celebrate the season\, stay active\, and experience a little winter magic right here in San Jose! \nRuns November 21 – January 10 at the Purple Museum next to the TapeScape exhibit in the Traveling Exhibit Hall.
+URL:https://www.cdm.org/event/iceless-skating-rink/2026-12-29/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/sock-skating-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261229T093000
+DTEND;TZID=America/Los_Angeles:20261229T163000
+DTSTAMP:20261119T180510Z
+CREATED:20261119T180510Z
+LAST-MODIFIED:20261119T180510Z
+UID:10009783-1798536600-1798561800@www.cdm.org
+SUMMARY:Discover the Holidays
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nGlide Into Winter Fun at the Purple Museum! \nGet ready to glide\, spin\, and make magical winter memories at Children's Discovery Museum of San Jose! Our Iceless Skating Rink brings the excitement of ice skating indoors\, offering a fun-filled skating experience for the whole family without the ice! Whether taking your first glide or showing off your best moves\, everyone can join in the wintertime fun. \nIt's the perfect way to celebrate the season\, stay active\, and experience a little winter magic right here in San Jose! \nRuns November 21 – January 10 at the Purple Museum next to the TapeScape exhibit in the Traveling Exhibit Hall.
+URL:https://www.cdm.org/event/discover-the-holidays/2026-12-29/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/discover-the-holidays-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261229T100000
+DTEND;TZID=America/Los_Angeles:20261229T160000
+DTSTAMP:20261123T231550Z
+CREATED:20261123T231532Z
+LAST-MODIFIED:20261123T231550Z
+UID:10010146-1798538400-1798560000@www.cdm.org
+SUMMARY:LEGO Winter Wonderland
+DESCRIPTION:
+URL:https://www.cdm.org/event/lego-winter-wonderland/2026-12-29/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Programs,Neiman Art Studio
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/lego-winter-wonderland-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261229T100000
+DTEND;TZID=America/Los_Angeles:20261229T160000
+DTSTAMP:20261202T225419Z
+CREATED:20261202T225241Z
+LAST-MODIFIED:20261202T225419Z
+UID:10010254-1798538400-1798560000@www.cdm.org
+SUMMARY:Winter Story Explorations
+DESCRIPTION:
+URL:https://www.cdm.org/event/winter-story-explorations/2026-12-29/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Programs,Wonder Cabinet
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/12/art-studio-holidays-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261229T113000
+DTEND;TZID=America/Los_Angeles:20261229T120000
+DTSTAMP:20261103T202631Z
+CREATED:20261103T201900Z
+LAST-MODIFIED:20261103T202631Z
+UID:10009314-1798543800-1798545600@www.cdm.org
+SUMMARY:All Ages Storytime
+DESCRIPTION:
+URL:https://www.cdm.org/event/all-ages-storytime-2-2/2026-12-29/
+CATEGORIES:Museum Programs
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/06/all-ages-new.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20260909T174840Z
+CREATED:20250609T180928Z
+LAST-MODIFIED:20260909T174840Z
+UID:10008911-1798588800-1798675199@www.cdm.org
+SUMMARY:Outdoor Experiences
+DESCRIPTION:
+URL:https://www.cdm.org/event/outdoor-experiences/2026-12-30/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/bills-backyard-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20260909T174719Z
+CREATED:20250609T181223Z
+LAST-MODIFIED:20260909T174719Z
+UID:10008493-1798588800-1798675199@www.cdm.org
+SUMMARY:Indoor Exhibits
+DESCRIPTION:
+URL:https://www.cdm.org/event/indoor-exhibits/2026-12-30/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/airmaze-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261230T093000
+DTEND;TZID=America/Los_Angeles:20261230T163000
+DTSTAMP:20260710T171832Z
+CREATED:20250801T205345Z
+LAST-MODIFIED:20260710T171832Z
+UID:10006975-1798623000-1798648200@www.cdm.org
+SUMMARY:Holiday Hours Dec-Jan
+DESCRIPTION:
+URL:https://www.cdm.org/event/holiday-hours-january/2026-12-30/
+CATEGORIES:Museum Hours
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261230T093000
+DTEND;TZID=America/Los_Angeles:20261230T163000
+DTSTAMP:20261119T180800Z
+CREATED:20261112T234058Z
+LAST-MODIFIED:20261119T180800Z
+UID:10009430-1798623000-1798648200@www.cdm.org
+SUMMARY:Iceless Skating Rink
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nGlide Into Winter Fun at the Purple Museum! \nGet ready to glide\, spin\, and make magical winter memories at Children's Discovery Museum of San Jose! Our Iceless Skating Rink brings the excitement of ice skating indoors\, offering a fun-filled skating experience for the whole family without the ice! Whether taking your first glide or showing off your best moves\, everyone can join in the wintertime fun. \nIt's the perfect way to celebrate the season\, stay active\, and experience a little winter magic right here in San Jose! \nRuns November 21 – January 10 at the Purple Museum next to the TapeScape exhibit in the Traveling Exhibit Hall.
+URL:https://www.cdm.org/event/iceless-skating-rink/2026-12-30/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/sock-skating-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261230T093000
+DTEND;TZID=America/Los_Angeles:20261230T163000
+DTSTAMP:20261119T180510Z
+CREATED:20261119T180510Z
+LAST-MODIFIED:20261119T180510Z
+UID:10009784-1798623000-1798648200@www.cdm.org
+SUMMARY:Discover the Holidays
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nGlide Into Winter Fun at the Purple Museum! \nGet ready to glide\, spin\, and make magical winter memories at Children's Discovery Museum of San Jose! Our Iceless Skating Rink brings the excitement of ice skating indoors\, offering a fun-filled skating experience for the whole family without the ice! Whether taking your first glide or showing off your best moves\, everyone can join in the wintertime fun. \nIt's the perfect way to celebrate the season\, stay active\, and experience a little winter magic right here in San Jose! \nRuns November 21 – January 10 at the Purple Museum next to the TapeScape exhibit in the Traveling Exhibit Hall.
+URL:https://www.cdm.org/event/discover-the-holidays/2026-12-30/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/discover-the-holidays-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261230T100000
+DTEND;TZID=America/Los_Angeles:20261230T160000
+DTSTAMP:20261123T231550Z
+CREATED:20261123T231532Z
+LAST-MODIFIED:20261123T231550Z
+UID:10010147-1798624800-1798646400@www.cdm.org
+SUMMARY:LEGO Winter Wonderland
+DESCRIPTION:
+URL:https://www.cdm.org/event/lego-winter-wonderland/2026-12-30/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Programs,Neiman Art Studio
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/lego-winter-wonderland-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261230T100000
+DTEND;TZID=America/Los_Angeles:20261230T160000
+DTSTAMP:20261202T225419Z
+CREATED:20261202T225241Z
+LAST-MODIFIED:20261202T225419Z
+UID:10010255-1798624800-1798646400@www.cdm.org
+SUMMARY:Winter Story Explorations
+DESCRIPTION:
+URL:https://www.cdm.org/event/winter-story-explorations/2026-12-30/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Programs,Wonder Cabinet
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/12/art-studio-holidays-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261230T113000
+DTEND;TZID=America/Los_Angeles:20261230T120000
+DTSTAMP:20261104T221024Z
+CREATED:20261103T202229Z
+LAST-MODIFIED:20261104T221024Z
+UID:10009338-1798630200-1798632000@www.cdm.org
+SUMMARY:Toddler Storytime
+DESCRIPTION:
+URL:https://www.cdm.org/event/toddler-storytime-2/2026-12-30/
+CATEGORIES:Museum Programs,Wonder Cabinet
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/06/toddler-storytime-new.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20260909T174840Z
+CREATED:20250609T180928Z
+LAST-MODIFIED:20260909T174840Z
+UID:10008912-1798675200-1798761599@www.cdm.org
+SUMMARY:Outdoor Experiences
+DESCRIPTION:
+URL:https://www.cdm.org/event/outdoor-experiences/2026-12-31/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/bills-backyard-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20260909T174719Z
+CREATED:20250609T181223Z
+LAST-MODIFIED:20260909T174719Z
+UID:10008494-1798675200-1798761599@www.cdm.org
+SUMMARY:Indoor Exhibits
+DESCRIPTION:
+URL:https://www.cdm.org/event/indoor-exhibits/2026-12-31/
+CATEGORIES:Museum Special
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/04/airmaze-feature5x4.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261231T093000
+DTEND;TZID=America/Los_Angeles:20261231T160000
+DTSTAMP:20261216T184311Z
+CREATED:20251023T201721Z
+LAST-MODIFIED:20261216T184311Z
+UID:10003852-1798709400-1798732800@www.cdm.org
+SUMMARY:Noon Year's Eve
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nNoon Year’s Eve \nThursday\, December 31\nBall drops at 12:00 pm | 1:00 pm | 2:00 pm \nWant to ring in the New Year with family and friends but have a bedtime before midnight? No problem! Celebrate the arrival of 2027 at the Purple Museum with a festive daytime celebration featuring a live performance by Choo Choo Soul\, a DJ-led dance party\, glitter tattoos\, and New Year's Eve crown decorating.  \nJoin us for our own version of the famous Times Square Ball Drop\, complete with countdowns at 12\, 1\, and 2 pm and plenty of confetti! It's a whole lot of New Year's Eve excitement\, all before bedtime!
+URL:https://www.cdm.org/event/noon-years-eve/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/10/noon-years-eve-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261231T093000
+DTEND;TZID=America/Los_Angeles:20261231T163000
+DTSTAMP:20260710T171832Z
+CREATED:20250801T205345Z
+LAST-MODIFIED:20260710T171832Z
+UID:10006976-1798709400-1798734600@www.cdm.org
+SUMMARY:Holiday Hours Dec-Jan
+DESCRIPTION:
+URL:https://www.cdm.org/event/holiday-hours-january/2026-12-31/
+CATEGORIES:Museum Hours
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261231T093000
+DTEND;TZID=America/Los_Angeles:20261231T163000
+DTSTAMP:20261119T180800Z
+CREATED:20261112T234058Z
+LAST-MODIFIED:20261119T180800Z
+UID:10009431-1798709400-1798734600@www.cdm.org
+SUMMARY:Iceless Skating Rink
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nGlide Into Winter Fun at the Purple Museum! \nGet ready to glide\, spin\, and make magical winter memories at Children's Discovery Museum of San Jose! Our Iceless Skating Rink brings the excitement of ice skating indoors\, offering a fun-filled skating experience for the whole family without the ice! Whether taking your first glide or showing off your best moves\, everyone can join in the wintertime fun. \nIt's the perfect way to celebrate the season\, stay active\, and experience a little winter magic right here in San Jose! \nRuns November 21 – January 10 at the Purple Museum next to the TapeScape exhibit in the Traveling Exhibit Hall.
+URL:https://www.cdm.org/event/iceless-skating-rink/2026-12-31/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/sock-skating-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261231T093000
+DTEND;TZID=America/Los_Angeles:20261231T163000
+DTSTAMP:20261119T180510Z
+CREATED:20261119T180510Z
+LAST-MODIFIED:20261119T180510Z
+UID:10009785-1798709400-1798734600@www.cdm.org
+SUMMARY:Discover the Holidays
+DESCRIPTION:Date:\n\n\n\n\n\n\n\n\n\n\nTime:\n\n\n\n\n\n\n\n\n\n\n\n\nGlide Into Winter Fun at the Purple Museum! \nGet ready to glide\, spin\, and make magical winter memories at Children's Discovery Museum of San Jose! Our Iceless Skating Rink brings the excitement of ice skating indoors\, offering a fun-filled skating experience for the whole family without the ice! Whether taking your first glide or showing off your best moves\, everyone can join in the wintertime fun. \nIt's the perfect way to celebrate the season\, stay active\, and experience a little winter magic right here in San Jose! \nRuns November 21 – January 10 at the Purple Museum next to the TapeScape exhibit in the Traveling Exhibit Hall.
+URL:https://www.cdm.org/event/discover-the-holidays/2026-12-31/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Events
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/11/discover-the-holidays-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261231T100000
+DTEND;TZID=America/Los_Angeles:20261231T160000
+DTSTAMP:20261202T225419Z
+CREATED:20261202T225241Z
+LAST-MODIFIED:20261202T225419Z
+UID:10010256-1798711200-1798732800@www.cdm.org
+SUMMARY:Winter Story Explorations
+DESCRIPTION:
+URL:https://www.cdm.org/event/winter-story-explorations/2026-12-31/
+LOCATION:Children’s Discovery Museum\, 180 Woz Way\, San Jose\, CA\, 95110\, United States
+CATEGORIES:Museum Programs,Wonder Cabinet
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2026/12/art-studio-holidays-tile.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261231T113000
+DTEND;TZID=America/Los_Angeles:20261231T120000
+DTSTAMP:20261104T221024Z
+CREATED:20261103T202229Z
+LAST-MODIFIED:20261104T221024Z
+UID:10009339-1798716600-1798718400@www.cdm.org
+SUMMARY:Toddler Storytime
+DESCRIPTION:
+URL:https://www.cdm.org/event/toddler-storytime-2/2026-12-31/
+CATEGORIES:Museum Programs,Wonder Cabinet
+ATTACH;FMTTYPE=image/png:https://www.cdm.org/wp-content/uploads/2025/06/toddler-storytime-new.png
+END:VEVENT
+END:VCALENDAR
