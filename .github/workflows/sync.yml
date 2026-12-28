@@ -1,0 +1,51 @@
+name: Mirror CDM museum calendar
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch ICS feed
+        run: |
+          set -euo pipefail
+          ok=0
+          for i in 1 2 3; do
+            code=$(curl -sS -o museum.ics.new -w "%{http_code}" -L \
+              --max-time 60 \
+              "https://www.cdm.org/calendar/?ical=1" || echo 000)
+            echo "attempt $i: HTTP $code"
+            if [ "$code" = "200" ] && grep -q "BEGIN:VCALENDAR" museum.ics.new 2>/dev/null; then
+              ok=1
+              break
+            fi
+            sleep 30
+          done
+          if [ "$ok" != "1" ]; then
+            echo "::error::Feed fetch failed or response was not a valid ICS (keeping previous mirror)"
+            rm -f museum.ics.new
+            exit 1
+          fi
+
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          if [ -f museum.ics ] && cmp -s museum.ics museum.ics.new; then
+            echo "Feed unchanged"
+            rm -f museum.ics.new
+            exit 0
+          fi
+          mv museum.ics.new museum.ics
+          git config user.name "cdm-calendar-mirror"
+          git config user.email "action@github.com"
+          git add museum.ics
+          git commit -m "Sync museum calendar $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
